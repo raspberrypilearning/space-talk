@@ -1,27 +1,59 @@
-## ما التالي؟
+## قم بتطوير مشروعك
 
-إذا كنت تتبع مسار [مقدمة إلى Scratch](https://projects.raspberrypi.org/ar-SA/pathways/scratch-intro)، يمكنك الانتقال إلى مشروع [اللحاق بالحافلة](https://projects.raspberrypi.org/ar-SA/projects/catch-the-bus). في هذا المشروع، ستقوم ببرمجة رسم متحرك مع كائنات تحتاج الوصول إلى حافلة قبل مغادرتها.
+<div style="display: flex; flex-wrap: wrap">
+<div style="flex-basis: 200px; flex-grow: 1; margin-right: 15px;">
+أضف الكائن ** Tera ** واستخدم أيًا من الكتل البرمجية التي تعلمتها لعمل "تعبير" للكائن ** Tera **.
+</div>
+<div>
 
---- print-only ---
+![الكائن Tera على المنصة.](images/tera-step.png){:width="300px"}
 
-![مشروع ’اللحاق بالباص’.](images/scratch-tour-bus.png)
-
---- /print-only ---
-
---- no-print ---
-
-<div class="scratch-preview" style="margin-left: 15px;">
-  <iframe allowtransparency="true" width="485" height="402" src="https://scratch.mit.edu/projects/embed/486719199/?autostart=false" frameborder="0"></iframe>
+</div>
 </div>
 
---- /no-print ---
+يمكنك أيضًا استخدام إضافة تحويل النص إلى كلام لجعل **برنامج Tera** يتحدث بصوت عالٍ:
 
-إذا كنت ترغب في الحصول على مزيد من المتعة في استكشاف Scratch، فيمكنك تجربة أي من [هذه المشاريع](https://projects.raspberrypi.org/ar-SA/projects?software%5B%5D=scratch&curriculum%5B%5D=%201).
+[[[scratch3-text-to-speech]]]
 
-***
-تمت ترجمة هذا المشروع بواسطة متطوعين:
+شخصية الكائن **Tera**هي اختيارك ، لذا استمتع باستخدام أفكارك الإبداعية الخاصة.
 
-ميس النداوي
-نادية علي قاسم
+```blocks3
+when this sprite clicked
 
-بفضل المتطوعين ، يمكننا إعطاء الناس في جميع أنحاء العالم فرصة للتعلم بلغتهم الخاصة. يمكنك مساعدتنا في الوصول إلى المزيد من الأشخاص من خلال التطوع للترجمة - مزيد من المعلومات على [rpf.io/translate](https://rpf.io/translate).
+say [Hello!] for [2] seconds
+
+say [Hello!]
+
+say [] // hide speech bubble
+
+think [Hmm...] for [2] seconds
+
+switch costume to [tera-d v]
+
+wait (1) seconds // 0.5 is half a second
+
+set [color v] effect to [0] // number up to 200
+
+clear graphic effects
+
+play sound [pop v] until done
+
+start sound [pop v]
+
+speak [hello]
+```
+
+يمكنك أيضًا "إعادة مزج" المشروع لإجراء أي تغييرات تريدها. يمكنك تغيير الخلفية، وكيفية تعبير الشخصيات، وحتى اختيار شخصيات مختلفة ومنحها تعابير وجه.
+
+**نصيحة:** انقر فوق الكائن في قائمة الكائن أسفل المنصة لتغيير التعليمة البرمجية، المظاهر، أو الصوت.
+
+--- collapse ---
+---
+title: المشروع الكامل
+---
+
+يمكنك عرض [المشروع المكتمل هنا](https://scratch.mit.edu/projects/485673032/){:target="_ blank"}.
+
+--- /collapse ---
+
+--- save ---
